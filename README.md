@@ -6,7 +6,7 @@ I have a background in Software Engineering and Data Science and an interest in 
 
 I'm currently developing my skills in data analysis through practical projects using Python, SQL and data visualisation.
 
-### Skills
+### Technical Skills
 - Python
 - SQL
 - Pandas
@@ -27,3 +27,8 @@ Analysed 9,994 sales records using Python, Pandas and Matplotlib to explore sale
 ### Education
 - MSc Data Science – UET Lahore
 - Bachelor's in Software Engineering – COMSATS Lahore
+
+### Currently Learning
+- Advanced SQL
+- Business Data Analysis
+- Data Visualisation
