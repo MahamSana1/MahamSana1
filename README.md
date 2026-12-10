@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Maham Sana
 
-<!--
-**MahamSana1/MahamSana1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Data Analysis
 
-Here are some ideas to get you started:
+I have a background in Software Engineering and Data Science and an interest in working with data to find useful insights and support business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my skills in data analysis through practical projects using Python, SQL and data visualisation.
+
+### Skills
+- Python
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualisation
+
+### Projects
+
+**1. Superstore Sales Data Analysis**
+
+Analysed 9,994 sales records using Python, Pandas and Matplotlib to explore sales trends, profitability, customer segments and regional performance.
+
+[View Project on GitHub](https://github.com/MahamSana1/superstore-sales-analysis)
+
+### Education
+- MSc Data Science – UET Lahore
+- Bachelor's in Software Engineering – COMSATS Lahore
